@@ -1,0 +1,534 @@
+<!doctype html>
+<html>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="style.css" />
+    <script src="main.js" defer></script>
+  </head>
+
+  <body>
+    <section class="w-full">
+      <header
+        class="mob-header px-5 flex justify-between items-center mx-auto block lg:hidden max-w-[1200px] mx-auto h-[100px]"
+      >
+        <div class="text-left">
+          <div class="flex items-center gap-2">
+            <img src="img/Group.png" alt="Логотип1" class="h-10" />
+            <img src="img/Vector.png" alt="Логотип2" />
+          </div>
+        </div>
+        <div class="text-right">
+          <div class="toggle-mob-menu hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+          </div>
+
+          <nav class="menu">
+            <div class="toggle-mob-menu close">✕</div>
+            <div class="flex flex-col items-center">
+              <div class="mt-[30px] item-wrapp">
+                <div class="submenu-toggle flex items-center gap-2">
+                  <a href="#" class="text-gray-700 hover:text-black text-xl"
+                    >Про центр</a
+                  >
+                  <img
+                    src="img/icon-arrow.png"
+                    class="arrow w-4 h-4 cursor-pointer"
+                  />
+                </div>
+                <div class="text-left submenu hidden flex-col w-32">
+                  <div class="mt-[30px] ml-4">
+                    <a
+                      href="#"
+                      class="text-gray-700 hover:text-black text-base py-1"
+                      >Про нас</a
+                    >
+                  </div>
+                  <div class="mt-[30px] ml-4">
+                    <a
+                      href="#"
+                      class="text-gray-700 hover:text-black text-base py-1"
+                      >Тест</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <div class="mt-[30px] item-wrapp">
+                <div class="submenu-toggle flex items-center gap-2">
+                  <a href="#" class="text-gray-700 hover:text-black text-xl"
+                    >Напрямки</a
+                  >
+                  <img
+                    src="img/icon-arrow.png"
+                    class="arrow w-4 h-4 cursor-pointer"
+                  />
+                </div>
+                <div class="text-left submenu hidden flex-col w-32">
+                  <div class="mt-[30px] ml-4">
+                    <a
+                      href="#"
+                      class="text-gray-700 hover:text-black text-base py-1"
+                      >Корисне</a
+                    >
+                  </div>
+                  <div class="mt-[30px] ml-4">
+                    <a
+                      href="#"
+                      class="text-gray-700 hover:text-black text-base py-1"
+                      >Відгуки</a
+                    >
+                  </div>
+                  <div class="mt-[30px] ml-4">
+                    <a
+                      href="#"
+                      class="text-gray-700 hover:text-black text-base py-1"
+                      >Контакти</a
+                    >
+                  </div>
+                </div>
+              </div>
+              <a
+                href="#"
+                class="mt-[30px] text-gray-700 hover:text-black text-xl"
+                >Корисне</a
+              >
+              <a
+                href="#"
+                class="mt-[30px] text-gray-700 hover:text-black text-xl"
+                >Відгуки</a
+              >
+              <a
+                href="#"
+                class="mt-[30px] text-gray-700 hover:text-black text-xl"
+                >Контакти</a
+              >
+              <div class="mt-[60px] flex items-center gap-2 text-gray-700">
+                <img src="img/icon-mail.png" class="h-[24px] w-[24px]" />
+                <span>znatokdp@gmail.com</span>
+              </div>
+              <div class="mt-[20px] flex items-center gap-2 text-gray-700">
+                <img src="img/icone-phone.png" class="h-[24px] w-[24px]" />
+                <span>+38 (097) 362-21-00</span>
+              </div>
+              <div
+                class="mt-[10px] text-[14px] underline text-[#23A95C] cursor-pointer"
+              >
+                Замовити дзвінок
+              </div>
+              <div class="my-[40px] flex items-center justify-center gap-2">
+                <img
+                  src="img/Instagram.png"
+                  alt="Instagram"
+                  class="h-[40px] w-[40px]"
+                />
+                <img
+                  src="img/Facebook.png"
+                  alt="Facebook"
+                  class="h-[40px] w-[40px]"
+                />
+              </div>
+              <div class="flex items-center">
+                <button
+                  class="text-[14px] h-[46px] bg-[#23A95C] text-white px-10 py-2 rounded-3xl hover:bg-green-600"
+                >
+                  Спробувати безкоштовно
+                </button>
+              </div>
+            </div>
+          </nav>
+        </div>
+      </header>
+
+      <header
+        class="hidden lg:block max-w-[1200px] mx-auto h-[169px] py-[30px]"
+      >
+        <div class="flex items-center justify-between">
+          <div class="flex items-center gap-6">
+            <div class="flex gap-[40px]">
+              <div class="flex items-center gap-2 text-gray-700">
+                <img src="img/icon-mail.png" class="h-[24px] w-[24px]" />
+                <span>znatokdp@gmail.com</span>
+              </div>
+
+              <div class="flex items-center gap-2 text-gray-700">
+                <img src="img/icone-phone.png" class="h-[24px] w-[24px]" />
+                <span>+38 (097) 362-21-00</span>
+              </div>
+              <div class="text-[14px] underline text-[#23A95C] cursor-pointer">
+                Замовити дзвінок
+              </div>
+            </div>
+          </div>
+
+          <div class="flex items-center justify-end gap-2">
+            <img
+              src="img/Instagram.png"
+              alt="Instagram"
+              class="h-[40px] w-[40px]"
+            />
+            <img
+              src="img/Facebook.png"
+              alt="Facebook"
+              class="h-[40px] w-[40px]"
+            />
+          </div>
+        </div>
+
+        <div
+          class="h-[49px] mt-[20px] w-full bg-white flex items-center justify-between"
+        >
+          <div class="flex items-center gap-2">
+            <img src="img/Group.png" alt="Логотип1" class="h-10" />
+            <img src="img/Vector.png" alt="Логотип2" />
+          </div>
+
+          <nav class="full-menu flex-1 flex justify-center gap-8">
+            <div class="item-wrapp">
+              <div class="submenu-toggle flex items-center">
+                <a href="#" class="text-gray-700 hover:text-black">
+                  Про центр
+                </a>
+                <img class="arrow" src="img/icon-arrow.png" />
+              </div>
+              <div class="text-left submenu hidden flex-col w-32">
+                <div class="ml-4">
+                  <a
+                    href="#"
+                    class="text-gray-700 hover:text-black text-base py-1"
+                    >Про нас</a
+                  >
+                </div>
+                <div class="ml-4">
+                  <a
+                    href="#"
+                    class="text-gray-700 hover:text-black text-base py-1"
+                    >Тест</a
+                  >
+                </div>
+              </div>
+            </div>
+            <div class="item-wrapp">
+              <div class="submenu-toggle flex items-center">
+                <a href="#" class="text-gray-700 hover:text-black">
+                  Напрямки
+                </a>
+                <img class="arrow" src="img/icon-arrow.png" />
+              </div>
+              <div class="text-left submenu hidden flex-col w-32">
+                <div class="ml-4">
+                  <a
+                    href="#"
+                    class="text-gray-700 hover:text-black text-base py-1"
+                    >Для&nbsp;дошкільнят</a
+                  >
+                </div>
+                <div class="ml-4">
+                  <a
+                    href="#"
+                    class="text-gray-700 hover:text-black text-base py-1"
+                    >Для школярів</a
+                  >
+                </div>
+                <div class="ml-4">
+                  <a
+                    href="#"
+                    class="text-gray-700 hover:text-black text-base py-1"
+                    >Для дорослих</a
+                  >
+                </div>
+              </div>
+            </div>
+
+            <a href="#" class="text-gray-700 hover:text-black"> Корисне</a>
+            <a href="#" class="text-gray-700 hover:text-black"> Відгуки</a>
+            <a href="#" class="text-gray-700 hover:text-black"> Контакти</a>
+          </nav>
+
+          <div class="flex items-center">
+            <button
+              class="text-[14px] h-[46px] bg-[#23A95C] text-white px-10 py-2 rounded-3xl hover:bg-green-600"
+            >
+              Спробувати безкоштовно
+            </button>
+          </div>
+        </div>
+      </header>
+    </section>
+
+    <section class="w-full flex flex-col">
+      <!-- Верхний серый блок -->
+      <div class="bg-[#F6F6F6]">
+        <div class="max-w-[1200px] mx-auto">
+          <div class="flex flex-col lg:flex-row justify-between gap-[40px]">
+            <!-- Левая колонка: текст -->
+            <div
+              class="mt-[160px] lg:w-1/2 w-full px-4 lg:px-0 text-center lg:text-left"
+            >
+              <h1 class="text-3xl lg:text-4xl font-bold mb-6">
+                Розкрий свій потенціал з онлайн заняттями центру ЗнатОК
+              </h1>
+              <p class="text-base lg:text-lg text-gray-700 leading-relaxed">
+                Навчайтеся онлайн з кращими викладачами із різних напрямків: від
+                іноземних мов та шкільних предметів до розвитку малят, творчості
+                та мистецтва.
+              </p>
+              <button
+                class="mt-[20px] text-[14px] h-[46px] bg-[#23A95C] text-white px-10 py-2 rounded-3xl hover:bg-green-600"
+              >
+                Записатися на безкоштовний урок
+              </button>
+            </div>
+            <!-- Правая колонка: картинка -->
+            <div
+              class="mt-[60px] lg:w-1/2 w-full flex justify-center lg:justify-end relative"
+            >
+              <img
+                src="img/img-hero.png"
+                alt="Hero image"
+                class="w-full max-w-[500px] lg:max-w-[600px] object-contain lg:mr-[-60px]"
+              />
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Нижний белый блок с квадратиками -->
+      <div class="relative -mt-[60px]">
+        <div
+          class="max-w-[1210px] mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-[20px] justify-items-center px-4 lg:px-0"
+        >
+          <div
+            class="hero-card relative p-[20px_30px] text-left bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[230px] w-[285px]"
+          >
+            <img
+              src="img/emoji-flag.png"
+              alt="иконка"
+              class="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px]"
+            />
+
+            <h2 class="text-xl font-semibold mb-[10px]">Іноземні мови:</h2>
+            <ul class="text-gray-700">
+              <li>— англійська</li>
+              <li>— італійська</li>
+              <li>— польська</li>
+              <li>— французька</li>
+              <li>— німецька</li>
+              <li>— іспанська</li>
+            </ul>
+          </div>
+
+          <div
+            class="hero-card relative p-[20px_30px] text-left bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[230px] w-[285px]"
+          >
+            <img
+              src="img/emoji-books.png"
+              alt="иконка"
+              class="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px]"
+            />
+
+            <h2 class="text-xl font-semibold mb-[10px]">Шкільні предмети:</h2>
+            <ul class="text-gray-700">
+              <li>— інформатика та ІТ</li>
+              <li>— математика</li>
+              <li>— фізика</li>
+              <li>— хімія</li>
+            </ul>
+          </div>
+          <div
+            class="hero-card relative p-[20px_30px] text-left bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[230px] w-[285px]"
+          >
+            <img
+              src="img/emoji-puzzle.png"
+              alt="иконка"
+              class="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px]"
+            />
+
+            <h2 class="text-xl font-semibold mb-[10px]">Розвиток для малят:</h2>
+            <ul class="text-gray-700">
+              <li>— шахи</li>
+              <li>— дошкільна підготовка</li>
+              <li>— ментальна арифметика</li>
+              <li>— заняття з логопедом</li>
+              <li>— акторська майстерність</li>
+              <li>— пластилінографія</li>
+            </ul>
+          </div>
+          <div
+            class="hero-card relative p-[20px_30px] text-left bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[230px] w-[285px]"
+          >
+            <img
+              src="img/emoji-paint.png"
+              alt="иконка"
+              class="absolute top-0 left-0 -translate-x-1/2 -translate-y-1/2 w-[60px] h-[60px]"
+            />
+
+            <h2 class="text-xl font-semibold mb-[10px]">
+              Творчість та мистецтво:
+            </h2>
+            <ul class="text-gray-700">
+              <li>— малювання та живопис</li>
+              <li>— акторська майстерність</li>
+              <li>— гімнастика</li>
+              <li>— вокал та постановка мови</li>
+              <li>— уроки грі на гітарі</li>
+              <li>— логіка</li>
+              <li>— пластилінографія</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="benefits w-full">
+      <div class="px-5 py-10 mx-auto max-w-[1200px] h-[645px] flex flex-col">
+        <h2 class="text-3xl font-bold text-gray-800 mb-8 text-center">
+          Our Features
+        </h2>
+        <div
+          class="justify-items-center flex-1 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6"
+        >
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/1.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              Розгалужена мережа філій
+            </h2>
+            <p>
+              Філії у Києві, Дніпрі та Одесі, що забезпечують зручний доступ до
+              навчання для дорослих та дітей з різних міст
+            </p>
+          </div>
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/2.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              Велика онлайн-школа
+            </h2>
+            <p>
+              Дозволяє отримати якісну освіту та розвиток з будь-якої точки
+              світу
+            </p>
+          </div>
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/3.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              1000+ задоволених студентів
+            </h2>
+            <p>
+              Свідчать про якісну роботу центру та професіоналізм його
+              викладачів
+            </p>
+          </div>
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/4.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              20+ активних напрямків
+            </h2>
+            <p>
+              Іноземні мови, шкільні предмети, розвиток для малят, творчість та
+              мистецтво
+            </p>
+          </div>
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/5.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              Велика команда професійних викладачів
+            </h2>
+            <p>Забезпечують якісне та ефективне навчання у всіх напрямках</p>
+          </div>
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/6.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              Надійний механізм роботи
+            </h2>
+            <p>
+              Працює без перебоїв та заради задоволення інтересів та потреб
+              дітей та їх батьків
+            </p>
+          </div>
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/7.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              Висока якість викладання
+            </h2>
+            <p>Якість викладання суворо контролюється керівництвом центру</p>
+          </div>
+          <div
+            class="hero-card p-[20px_30px] bg-[#FEFFFE] rounded-2xl shadow-md text-lg font-semibold h-[278px] w-[285px] flex flex-col items-center"
+          >
+            <img
+              src="img/benefits/8.png"
+              alt="Icon"
+              class="w-[80px] h-[80px] mb-4"
+            />
+            <h2
+              class="text-center text-xl font-semibold mb-[10px] text-[#23A95C]"
+            >
+              Орієнтація на результат
+            </h2>
+            <p>
+              Навчальні програми спрямовані на досягнення результату для дітей
+              та їх батьків
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </body>
+</html>
